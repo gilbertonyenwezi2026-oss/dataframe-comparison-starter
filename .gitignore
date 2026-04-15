@@ -1,0 +1,28 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Go
+bin/
+*.exe
+*.test
+*.out
+vendor/
+
+# Benchmark output
+results/*.csv
+results/*.log
+results/*.txt
